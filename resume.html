@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasa NL | Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #243b55;
+            color: white;
+            padding: 22px 8%;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        nav {
+            background: #141e30;
+            padding: 15px 8%;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #70d6ff;
+        }
+
+        .resume {
+            max-width: 900px;
+            margin: 35px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .resume-header {
+            text-align: center;
+            border-bottom: 2px solid #2876b5;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .resume-header h2 {
+            color: #243b55;
+            font-size: 32px;
+        }
+
+        .resume-header p {
+            color: #666;
+            margin-top: 8px;
+        }
+
+        .print-btn {
+            display: block;
+            margin: 0 auto 25px;
+            padding: 10px 22px;
+            background: #2876b5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .print-btn:hover {
+            background: #17618f;
+        }
+
+        section {
+            margin-bottom: 28px;
+        }
+
+        section h3 {
+            color: #243b55;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .education-item,
+        .project {
+            margin-bottom: 18px;
+        }
+
+        .education-item strong,
+        .project strong {
+            color: #2876b5;
+            font-size: 17px;
+        }
+
+        .skill {
+            margin-bottom: 15px;
+        }
+
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .bar {
+            background: #e1e8f0;
+            height: 10px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background: #2876b5;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        footer {
+            background: #243b55;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media(max-width: 600px) {
+            .resume {
+                margin: 15px;
+                padding: 22px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            header, nav, footer, .print-btn {
+                display: none;
+            }
+
+            .resume {
+                margin: 0;
+                padding: 15px;
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Manasa NL</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+</nav>
+
+<div class="resume">
+
+    <div class="resume-header">
+        <h2>Resume</h2>
+        <p>
+            Manasa NL | B.E. Computer Science & Engineering
+        </p>
+        <p>Email: manasagowda5@gmail.com</p>
+    </div>
+
+    <button class="print-btn" onclick="window.print()">
+        Print / Save as PDF
+    </button>
+
+    <section>
+        <h3>Objective</h3>
+        <p>
+            Motivated CSE student seeking an internship where I can
+            apply web development skills and keep learning.
+        </p>
+    </section>
+
+    <section>
+        <h3>Education</h3>
+
+        <div class="education-item">
+            <strong>B.E. in Computer Science & Engineering</strong>
+            <p>Coorg Institute of Technology, Ponnampet (VTU)</p>
+            <p>2024 – 2028</p>
+        </div>
+
+        <div class="education-item">
+            <strong>Pre-University (PUC)</strong>
+            <p>Vijaya Bifurcated PU College</p>
+            <p>2022 | 93%</p>
+        </div>
+    </section>
+
+    <section>
+        <h3>Skills</h3>
+
+        <div class="skill">
+            <div class="skill-name">
+                <span>Python</span><span>90%</span>
+            </div>
+            <div class="bar"><div class="progress" style="width:90%"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">
+                <span>C++</span><span>80%</span>
+            </div>
+            <div class="bar"><div class="progress" style="width:80%"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">
+                <span>C</span><span>70%</span>
+            </div>
+            <div class="bar"><div class="progress" style="width:70%"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">
+                <span>SQL</span><span>60%</span>
+            </div>
+            <div class="bar"><div class="progress" style="width:60%"></div></div>
+        </div>
+    </section>
+
+    <section>
+        <h3>Projects</h3>
+
+        <div class="project">
+            <strong>HomelyHub</strong>
+            <p>
+                A property-booking platform built using MERN Stack
+                with an AI-powered Trip Planner.
+            </p>
+        </div>
+
+        <div class="project">
+            <strong>AI Goal-to-Roadmap Planner</strong>
+            <p>
+                Developed an AI application that converts a user's
+                goal into a personalized, step-by-step roadmap using
+                a RAG pipeline and LangGraph-based agent workflow.
+            </p>
+        </div>
+
+        <div class="project">
+            <strong>ID Card Generator</strong>
+            <p>
+                Built a responsive web application for creating
+                customizable ID cards for multiple use cases,
+                with a clean and intuitive interface.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h3>Interests</h3>
+        <ul>
+            <li>Reading Books</li>
+            <li>Acting</li>
+            <li>Exploring</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Manasa NL. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

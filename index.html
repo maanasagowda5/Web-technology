@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasa NL | Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fc;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            padding: 25px 8%;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        nav {
+            background-color: #141e30;
+            padding: 15px 8%;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #70d6ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 20px;
+            background: linear-gradient(135deg, #dbeafe, #eff6ff);
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            color: #243b55;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            background-color: #2876b5;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            margin: 8px;
+        }
+
+        .buttons a:hover {
+            background-color: #17618f;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .container h2 {
+            color: #243b55;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 50px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h2 {
+                font-size: 27px;
+            }
+
+            .container {
+                margin: 20px;
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Manasa NL</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Hi, I'm Manasa NL.</h2>
+
+        <p>
+            Computer Science & Engineering student at
+            Coorg Institute of Technology.
+            I like building small, useful things for the web.
+        </p>
+
+        <div class="buttons">
+            <a href="resume.html">View Resume</a>
+            <a href="biodata.html">View Bio-data</a>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>About This Site</h2>
+
+        <p>
+            This is my personal website for the Web Technology Lab
+            (BCSL504). It has a resume page and a bio-data page,
+            built with HTML, CSS, JavaScript and jQuery.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Manasa NL. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
